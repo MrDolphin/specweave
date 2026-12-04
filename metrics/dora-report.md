@@ -1,6 +1,6 @@
 # DORA Metrics Report
 
-**Generated**: Dec 3, 2026 at 6:08:54 AM
+**Generated**: Dec 4, 2026 at 9:28:07 AM
 **Period**: Last 30 days
 
 ---
@@ -9,7 +9,7 @@
 
 | Metric | Value | Tier | Status |
 |--------|-------|------|--------|
-| **Deployment Frequency** | 56 deploys/month | 🏆 Elite | ✅ |
+| **Deployment Frequency** | 55 deploys/month | 🏆 Elite | ✅ |
 | **Lead Time for Changes** | 0 hours | ⚪ N/A | ℹ️ |
 | **Change Failure Rate** | 0% | ⚪ N/A | ℹ️ |
 | **Mean Time to Recovery** | 0 minutes | ⚪ N/A | ℹ️ |
@@ -20,7 +20,7 @@
 
 ## 🚀 Deployment Frequency
 
-**Current**: 56 deploys/month (🏆 Elite)
+**Current**: 55 deploys/month (🏆 Elite)
 
 **Industry Benchmarks**:
 - 🏆 Elite: Multiple deploys per day (>365/year)
@@ -121,4 +121,4 @@
 ---
 
 _This report was generated automatically by SpecWeave DORA Metrics Calculator_
-_Last updated: Dec 3, 2026_
+_Last updated: Dec 4, 2026_
