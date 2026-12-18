@@ -1,6 +1,6 @@
 # DORA Metrics Report
 
-**Generated**: Dec 17, 2026 at 9:45:25 PM
+**Generated**: Dec 18, 2026 at 11:56:41 AM
 **Period**: Last 30 days
 
 ---
@@ -121,4 +121,4 @@
 ---
 
 _This report was generated automatically by SpecWeave DORA Metrics Calculator_
-_Last updated: Dec 17, 2026_
+_Last updated: Dec 18, 2026_
